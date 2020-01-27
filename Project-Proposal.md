@@ -23,6 +23,7 @@ In addition, this project will include:
 ## Wireframes
 
 The game will only have a single page which has the game board rendered on the center; nav links to the Github and my LinkedIn are within the footer below the game board. Game control include start/pause game, reset game, and a lists of towers to drag and drop to the game board. All game controls are handled by mouse actions.
+
 ![](https://lh3.googleusercontent.com/OCxwjxKuSU6WFmdgvAszuM23eBsknyL5tNp0uchPLTV7Zh-dEpaV1-zRYm3QN-Bhcm2SHqwDDIurHXRYVGLjEfTaRn6cIHbVZmOI3m91RJQQnoYkbOGTW3enkwe4dJJ8Rq58SJO7QA2etugtlqeuDTBl-URd22M4LR19w2iWN33XU3GOE1DWLXAWAaFgqu3u1eV5vIEfEwiF35GhpvyXYa0p8d21MsVWKtmIHNoivSrsWeQQ4ISgxU-G-sf1kgBXTh6nTXYJmvc4_ibK6aDrQYnqknhU0_MVjvn8P4YPNP14FasTZBgshiecqf2YEIpNBrrKdf5mRqoxTwpeOn3yyhf3P8f0V3lCQrLCZe6A9vY4c36FDtYZXBjxDy5OGkGADAd6gghDmWWMS1PdNWFbaZE14oiAjV8edIG_FoKnmZN2kkJntdwJXurDZRdCM0pFimRFy_0muGTtHDioHReZJAkyLM9yC4cRQ_D5PB7sqewTyCkMK0ew8fkxDJCh5X7HUkYCPhk4TDzKO1ZUWZ3Qnn0hc87jgZmnsB61PyHxVM8809___RoNfeJE76hYgdOrsEiCBCGSoPLaDIPflznO7B4R-y1kSUzTTmLUp_Ua0ISnn69cZyptrZoFmwoq3giy8SnFnhXD_IKhksNnIuq3YmBJDDYpYmikPqSRU_yVy9LQch-w1q1U6w=w679-h555-no)
 
 
